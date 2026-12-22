@@ -19,7 +19,7 @@ function tryAdd(StudentRecord $record, string $code, float $score): void
 
 tryAdd($record, 'DCIT 201', 84);
 tryAdd($record, 'DCIT 203', 77);
-tryAdd($record, 'MATH 223', 62.5);
+tryAdd($record, 'MATH 223', 62.5);  
 tryAdd($record, 'UGRC 210', 101);   // above 100
 tryAdd($record, 'UGRC 210', -5);    // below 0
 tryAdd($record, 'DCIT 201', 90);    // duplicate
