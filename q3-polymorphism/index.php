@@ -30,4 +30,4 @@ foreach (['12345', '2241234567', '02412345ab'] as $badPhone) {
     } catch (InvalidArgumentException $e) {
         echo "Rejected '$badPhone': {$e->getMessage()}\n";
     }
-}//
+}
