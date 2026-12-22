@@ -15,7 +15,7 @@ foreach ([$rice, $milk, $kettle, $phone] as $product) {
     echo $product->getSummary() . "\n";
 }
 
-$today = '2026-12-22';   // fixed so the output is always the same
+$today = '2026-12-22';  
 echo "\nChecked on $today\n";
 foreach ([$rice, $milk] as $food) {
     echo $food->getSku() . ': ' . ($food->isExpired($today) ? 'expired' : 'not expired') . "\n";

@@ -48,8 +48,7 @@ class FoodItem extends Product
         parent::__construct($name, $price, $sku);
     }
 
-    // Y-m-d strings sort in date order, so they can be compared directly.
-    // An item is still good on its expiry date.
+   
     public function isExpired(string $today): bool
     {
         return $today > $this->expiryDate;
