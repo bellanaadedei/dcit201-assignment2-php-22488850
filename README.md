@@ -6,7 +6,7 @@
 
 ## How to run
 
-From the top folder (PHP 8.1 or newer):
+From the top folder
 
 ```
 php q1-encapsulation/index.php
