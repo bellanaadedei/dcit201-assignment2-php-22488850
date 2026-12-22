@@ -153,3 +153,5 @@ Error: Cannot instantiate abstract class ReportExporter
 - **Interface (`Exportable`)**: a contract saying what an exporter can do. `saveReport()` depends only on this, so it accepts any class that implements it.
 - **Abstract class (`ReportExporter`)**: the shared code and data (title, date, the export steps, the footer), with gaps for subclasses to fill. It cannot be instantiated.
 - **Trait (`Timestampable`)**: a small reusable method, `stamp()`, that can be added to any class, related or not, without inheritance.
+
+Yes I used AI to help me check out the errors in the code when i tried to run it and it produced errors
