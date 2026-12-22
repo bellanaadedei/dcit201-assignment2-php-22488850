@@ -1,7 +1,7 @@
 # DCIT 201 Assignment 2: Object-Oriented Programming in PHP
 
-**Name:** YOUR FULL NAME  
-**Student ID:** YOUR STUDENT ID  
+**Name:** Isabella Naa Dedei Godson-Amamoo  
+**Student ID:** 22488850
 **Repository:** https://github.com/bellanaadedei/dcit201-assignment2-php-22488850
 
 ## How to run

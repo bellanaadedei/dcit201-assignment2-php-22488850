@@ -1,6 +1,7 @@
 <?php
 // Name: ISABELLA NAA DEDEI GODSON-AMAMOO
-//  Student ID: 22488850
+// Student ID: 22488850
+// Question 2: Inheritance
 
 declare(strict_types=1);
 
