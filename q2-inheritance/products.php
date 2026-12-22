@@ -94,3 +94,4 @@ class SmartPhone extends ElectronicItem
         return parent::getSummary() . ", {$this->storageGb}GB storage";
     }
 }
+//
