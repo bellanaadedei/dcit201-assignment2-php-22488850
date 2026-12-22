@@ -12,11 +12,11 @@ class StudentRecord
         public readonly string $studentId,
         private string $name
     ) {
-        // \z means "very end of the string", so a trailing newline is rejected
+        
         if (!preg_match('/^[0-9]{8}\z/', $studentId)) {
             throw new InvalidArgumentException('Student ID must be exactly 8 digits.');
         }
-        // Reuse the setter so the name is trimmed and checked here too
+        
         $this->setName($name);
     }
 
@@ -49,7 +49,6 @@ class StudentRecord
         return true;
     }
 
-    // Returns null if the course has not been added
     public function getScore(string $courseCode): ?float
     {
         return $this->scores[$courseCode] ?? null;
@@ -72,7 +71,7 @@ class StudentRecord
     {
         $score = $this->getScore($courseCode);
 
-        // Checked from the top down, so 79.5 falls into B+
+        // 79.5 falls into B+
         return match (true) {
             $score === null => 'N/A',
             $score >= 80 => 'A',
